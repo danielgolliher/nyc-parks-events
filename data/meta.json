@@ -1,14 +1,12 @@
 {
- "builtAt": 1798749509,
+ "builtAt": 1798837080,
  "imgs": {
-  "http://www.nycgovparks.org/common_images/events/6877efab76fa4.jpg": "img/7b8adc0b9e055eff.webp",
   "http://www.nycgovparks.org/common_images/events/69400b9450a29.JPG": "img/013bd804434f915c.webp",
   "http://www.nycgovparks.org/common_images/events/6978eabaf1489.jpg": "img/8e985a2b477ca09b.webp",
   "http://www.nycgovparks.org/common_images/events/6a6b984a88b14.jpeg": "img/3b8f63d407550f3a.webp",
   "http://www.nycgovparks.org/common_images/events/6a6bbbb6c990d.png": "img/c11b7a0e459215e3.webp",
   "http://www.nycgovparks.org/common_images/events/6a8f350014084.png": "img/fb3dbd5ba78e8080.webp",
   "http://www.nycgovparks.org/common_images/events/6a9dabc4d9eeb.jpeg": "img/87bf6bab65b2351e.webp",
-  "http://www.nycgovparks.org/common_images/events/6aa94b4e90773.jpg": "img/f9ba5ee76b46bbfe.webp",
   "http://www.nycgovparks.org/common_images/events/6adb2d1de56f3.jpg": "img/4ffed613da3f3abe.webp",
   "http://www.nycgovparks.org/common_images/events/6afb4224705a5.jpg": "img/bf2e3ddf360a81fc.webp",
   "http://www.nycgovparks.org/common_images/events/6b05ebd3a564c.jpeg": "img/3bd69da1885c325c.webp",
@@ -19,5 +17,5 @@
   "http://www.nycgovparks.org/common_images/events/6b2acdd22cbcf.jpg": "img/70aef2eb4db0bb3b.webp",
   "http://www.nycgovparks.org/common_images/events/6b2b1d8e3f2f4.png": "img/305838ea5e551222.webp"
  },
- "rowsUpdatedAt": 1798725825
+ "rowsUpdatedAt": 1798814772
 }
